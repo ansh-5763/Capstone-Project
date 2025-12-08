@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bocado | Login</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Bocado</div>
+        <ul class="nav-links">
+            <li><a href="01_index.html">Home</a></li>
+            <li><a href="03_restaurants.html">Restaurants</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="06_about.html">About</a></li>
+            <li><a href="05_contact.html">Contact</a></li>
+            <li><a href="07_login.html">Login</a></li>
+            <li><a href="02_signup.html">Signup</a></li>
+        </ul>
+    </nav>
+
+
+    <section class="login-section">
+        <div class="login-box">
+            <h2>Welcome Back</h2>
+            <p>Login to continue</p>
+
+            <input type="email" placeholder="Email Address" id="email">
+            <input type="password" placeholder="Password">
+            <p id="message"></p>
+
+            <button>Login</button>
+
+            <p class="signup-link">Don't have an account? <a href="#">Sign Up</a></p>
+        </div>
+    </section>
+
+    <script>
+        let emailInput = document.getElementById('email');
+        let msg = document.getElementById('message');
+        msg.style.fontSize = "14px";
+        msg.style.color = "red";
+        msg.style.marginTop = "8px";
+        let loginBtn=document.getElementsByTagName('button')[0]
+
+        loginBtn.addEventListener("click", function () {
+            let value = emailInput.value;
+
+            if (value === "") {
+                msg.innerText = "Email is required";
+                msg.style.color = "red";
+            }
+            else if (value.includes("@") && value.includes(".com")) {
+                msg.innerText = "Valid Email ✓";
+                msg.style.color = "green";
+            }
+            else {
+                msg.innerText = "Invalid Email ✗";
+                msg.style.color = "red";
+            }
+        })
+
+    </script>
+
+</body>
+</html>

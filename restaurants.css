@@ -1,0 +1,254 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#fff;
+}
+
+.navbar{
+    width:100%;
+    padding:22px 60px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:white;
+    box-shadow:0 2px 12px rgba(0,0,0,0.15);
+}
+
+.logo{
+    font-size:32px;
+    font-weight:700;
+    color:#ff2e63;
+}
+
+.nav-links{
+    list-style:none;
+    display:flex;
+    gap:40px;
+    font-size:19px;
+    flex-wrap:wrap;
+}
+
+.nav-links li{
+    cursor:pointer;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:black;
+}
+
+.nav-links a:hover{
+    color:#ff2e63;
+}
+
+.header{
+    padding:60px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#ff2e63,#ff8a00,#ff0055);
+    color:white;
+}
+
+.header h1{
+    font-size:48px;
+    font-weight:800;
+}
+
+.header p{
+    margin-top:10px;
+    font-size:20px;
+}
+
+.filters{
+    display:flex;
+    gap:20px;
+    justify-content:center;
+    flex-wrap:wrap;
+    padding:30px 20px;
+}
+
+.filter{
+    padding:12px 18px;
+    background:#ffe4ec;
+    border-radius:25px;
+    color:#ff2e63;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.filter:hover{
+    background:#ff2e63;
+    color:white;
+}
+
+.restaurants{
+    padding:40px 40px;
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(260px,1fr));
+    gap:30px;
+}
+
+.rest-card{
+    background:white;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 18px rgba(0,0,0,0.15);
+    transition:0.3s;
+    cursor:pointer;
+}
+
+.rest-card:hover{
+    transform:scale(1.06);
+}
+
+.rest-card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.info{
+    padding:18px;
+}
+
+.info h3{
+    font-size:22px;
+    font-weight:700;
+}
+
+.info p{
+    margin-top:6px;
+    color:#555;
+}
+
+.rating{
+    display:inline-block;
+    margin-top:10px;
+    padding:6px 12px;
+    background:#ff2e63;
+    color:white;
+    border-radius:8px;
+    font-size:14px;
+}
+
+.rest-link{
+    text-decoration:none;
+    color:inherit;
+    display:flex;
+    background:#fff;
+    border-radius:12px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.05);
+    padding:10px;
+}
+
+@media (max-width:1024px){
+    .navbar{
+        padding:18px 30px;
+    }
+    .nav-links{
+        gap:28px;
+        font-size:17px;
+    }
+    .header h1{
+        font-size:40px;
+    }
+    .header p{
+        font-size:18px;
+    }
+    .restaurants{
+        padding:30px 24px;
+    }
+}
+
+@media (max-width:768px){
+    .navbar{
+        padding:12px 16px;
+        flex-direction:column;
+        align-items:flex-start;
+        gap:8px;
+    }
+    .logo{
+        font-size:26px;
+    }
+    .nav-links{
+        width:100%;
+        gap:16px;
+        justify-content:flex-start;
+        font-size:15px;
+    }
+    .header{
+        padding:40px 16px;
+    }
+    .header h1{
+        font-size:32px;
+    }
+    .header p{
+        font-size:16px;
+    }
+    .filters{
+        padding:20px 16px;
+        gap:14px;
+    }
+    .filter{
+        font-size:15px;
+        padding:10px 16px;
+    }
+    .restaurants{
+        padding:24px 16px;
+        gap:22px;
+        grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+    }
+    .rest-card{
+        border-radius:16px;
+    }
+    .rest-card img{
+        height:160px;
+    }
+}
+
+@media (max-width:480px){
+    .logo{
+        font-size:22px;
+    }
+    .nav-links{
+        font-size:14px;
+        gap:12px;
+    }
+    .header{
+        padding:32px 12px;
+    }
+    .header h1{
+        font-size:26px;
+    }
+    .header p{
+        font-size:14px;
+    }
+    .filters{
+        padding:18px 12px;
+        gap:10px;
+    }
+    .filter{
+        width:100%;
+        text-align:center;
+        font-size:14px;
+    }
+    .restaurants{
+        padding:20px 12px;
+        gap:18px;
+    }
+    .info h3{
+        font-size:20px;
+    }
+    .info p{
+        font-size:14px;
+    }
+    .rating{
+        font-size:13px;
+        padding:5px 10px;
+    }
+}
